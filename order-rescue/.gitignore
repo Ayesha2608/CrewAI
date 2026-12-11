@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+storage/
+*.sqlite3
+*.sqlite3-*
+crewai_settings.json
+.crewai/
+.env.*
+!.env.example

@@ -1,0 +1,7 @@
+# Smaller installation for offline mode; no CrewAI or API key required.
+streamlit==1.66.1
+pydantic==2.12.5
+pandas==3.1.1
+python-dotenv==1.2.4
+altair>=5.5,<7
+pytest==9.2.0

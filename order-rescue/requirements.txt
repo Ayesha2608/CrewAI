@@ -1,0 +1,8 @@
+# Verified with Python 3.12. Keep CrewAI pinned for the native compatible provider.
+crewai==1.15.41
+streamlit==1.66.1
+pydantic==2.12.5
+pandas==3.1.1
+python-dotenv==1.2.4
+altair>=5.5,<7
+pytest==9.2.0

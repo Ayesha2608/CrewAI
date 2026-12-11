@@ -1,0 +1,4 @@
+order_id,customer,sku,quantity,budget,deadline_days,units_per_day,production_cost_per_unit,delivery_days
+ORD-200,Campus Festival,TEE-WHT-M,200,1300,6,100,1.25,1
+ORD-310,Community Run,TEE-WHT-M,350,2400,8,100,1.25,1
+ORD-420,Book Club,TOTE-NAT,80,550,5,60,1.00,1
